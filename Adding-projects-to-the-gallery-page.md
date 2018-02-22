@@ -86,7 +86,7 @@ The index file is found [here](https://github.com/NYUAD-IM/website/tree/master/g
 {
   "title":"My project name",
   "folder_name":"project-folder-name",
-  "img":["01.png"]
+  "img":["01.png","02.png]
 }
 ```
 
