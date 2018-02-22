@@ -1,15 +1,13 @@
 # Introduction
-All the files you'll work with live on the [IM Website Github repo](https://github.com/NYUAD-IM/website/tree/master/gallery/data), in the gallery data folder (`gallery > data`). Below is the folder structure you'll be working with. `data` folder contains a `projects` folder that itself contains folders with data and images for each project featured on the gallery page. Each new project gets its own folder in the `projects` directory (specific on project folders can be found [here]()). In addition `index.json` file contains data that is used for ajax calls when the page is loaded - if you don't include the new project to the index file the project will not be displayed - details on indexing your project can be found [here]. 
+All the files you'll work with live on the [IM Website Github repo](https://github.com/NYUAD-IM/website/tree/master/gallery/data), in the gallery data folder (`gallery > data`). Below is the folder structure you'll be working with. `data` folder contains a `projects` folder that itself contains folders with data and images for each project featured on the gallery page. Each new project gets its own folder in the `projects` directory (specific on project folders can be found [here](https://github.com/NYUAD-IM/website/wiki/Adding-projects-to-the-gallery-page#2-creating-project-folder)). In addition `index.json` file contains data that is used for ajax calls when the page is loaded - if you don't include the new project to the index file the project will not be displayed - details on indexing your project can be found [here](https://github.com/NYUAD-IM/website/wiki/Adding-projects-to-the-gallery-page#5-updating-indexjson-file). To avoid weird errors make sure to follow the steps described below.
 ```
 | gallery
-| - index.html
 | | data
 | | - index.json
 | | | projects
 | | | - project-folder1
 | | | - project-folder2
 | | | - project-folder3
-| | img
 ``` 
 
 # Adding projects to the Gallery page
